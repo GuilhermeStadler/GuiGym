@@ -1,0 +1,34 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><meta name="theme-color" content="#101410">
+<title>GuiGym — Meu treino</title>
+<link rel="apple-touch-icon" href="./logo.png">
+<link rel="icon" type="image/png" href="./logo.png">
+<meta name="apple-mobile-web-app-title" content="GuiGym">
+<meta name="apple-mobile-web-app-capable" content="yes">
+<link rel="stylesheet" href="style.css?v=final"><script defer src="extras.js?v=final"></script><script defer src="app.js?v=final"></script><script defer src="cloud-config.js"></script><script defer src="cloud.js"></script>
+</head>
+<body>
+<div class="shell">
+<aside class="sidebar">
+<a class="brand" href="#inicio"><img class="brand-logo" src="./logo.png" alt="" width="42" height="42"><span class="brand-word">Gui<span class="accent">Gym</span></span></a>
+<div class="nav-label">ESPAÇO PESSOAL</div>
+<nav id="nav">
+<a href="#inicio" data-page="inicio"><span>⌂</span>Início</a>
+<a href="#treinar" data-page="treinar"><span>＋</span>Treinar</a>
+<a href="#rotinas" data-page="rotinas"><span>▤</span>Minhas rotinas</a>
+<a href="#historico" data-page="historico"><span>◷</span>Histórico</a>
+<a href="#evolucao" data-page="evolucao"><span>↗</span>Evolução</a><a href="#calendario" data-page="calendario"><span>▦</span>Calendário</a><a href="#cardio" data-page="cardio"><span>◉</span>Cardio</a><a href="#recordes" data-page="recordes"><span>★</span>Recordes</a><a href="#volume" data-page="volume"><span>▥</span>Volume</a>
+<a class="mobile-more" href="#mais" data-page="mais"><span>···</span>Mais</a></nav>
+<div class="sidebar-bottom"><div class="local-dot"></div><div><strong id="cloud-status-side">Armazenamento local</strong><small id="cloud-status-detail">Seus registros ficam neste aparelho.</small></div></div>
+</aside>
+<main>
+<header class="top"><div class="mobile-brand"><img class="brand-logo" src="./logo.png" alt="" width="42" height="42"><span class="brand-word">Gui<span class="accent">Gym</span></span></div><div class="top-date" id="today"></div><div class="row"><button class="ghost settings" data-action="cloud-settings" id="cloud-status-top">☁ Nuvem</button><button class="ghost settings" data-action="settings" aria-label="Backup e configurações">Backup</button></div></header>
+<section id="app"></section>
+<footer>GuiGym · Diário de treino pessoal</footer>
+</main>
+</div>
+<div id="toast" role="status"></div>
+<dialog id="modal"><div id="modal-content"></div></dialog>
+</body></html>
